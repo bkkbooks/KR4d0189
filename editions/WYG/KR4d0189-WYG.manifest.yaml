@@ -1,0 +1,128 @@
+canonical_identifier: bkk:krp/KR4d0189/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR4d0189/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 歐陽修撰集
+  date: '2015-08-24 23:58:07.614205'
+  source:
+    repository: kanripo
+    path: KR4d0189
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4d0189_000-WYG.yaml, hash: 'sha256:1070c2acd406266f5344645f3e0126ce0079c0c46c9f2425b6e42cfb6ca20460'}
+  - {seq: 1, filename: KR4d0189_001-WYG.yaml, hash: 'sha256:363e4218506c8fc74e504d03d78f497d279790ab90ed6977050878088d94c45b'}
+  - {seq: 2, filename: KR4d0189_002-WYG.yaml, hash: 'sha256:d19525060d48b3e95c6fd10bac4dfe5e69923164606393078da8d0c37b811699'}
+  - {seq: 3, filename: KR4d0189_003-WYG.yaml, hash: 'sha256:4bd60aec915690ad92a75bb8f7be2a008d2edc072cdf0e569786edaeb43522d6'}
+  - {seq: 4, filename: KR4d0189_004-WYG.yaml, hash: 'sha256:0c47dae85dfd7263ea25531d5123c1c296c914bd98ca65c661e1746abd067a40'}
+  - {seq: 5, filename: KR4d0189_005-WYG.yaml, hash: 'sha256:da0a89e746a9128edc79b0865ed16d9c434756a260979db8d5fe12d27cddfb39'}
+  - {seq: 6, filename: KR4d0189_006-WYG.yaml, hash: 'sha256:c5dbc7036787cb4565722000dad15f78cc4cdf519938fd6fc145695da60fd7b0'}
+  - {seq: 7, filename: KR4d0189_007-WYG.yaml, hash: 'sha256:2616b7c6d72eaa99eeb7764ec089fbb3ffc225d761306f88e5b0f4d14a64c5bc'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4d0189_000-WYG.markers.yaml, hash: 'sha256:119cf2317c581e32ccf578738bb2a5b6873e13f392160e661c5fc74108bb8954'}
+  - {seq: 1, role: markers, filename: assets/KR4d0189_001-WYG.markers.yaml, hash: 'sha256:d75f296a5a15c1ff9d3ecacce0743e93e2e05e323d15f9bf1b6f197901a5ce3c'}
+  - {seq: 2, role: markers, filename: assets/KR4d0189_002-WYG.markers.yaml, hash: 'sha256:23bbd291bf528b75bf8e2ff311d70d06b7352096a6d2ffe453f45069c0f11f6b'}
+  - {seq: 3, role: markers, filename: assets/KR4d0189_003-WYG.markers.yaml, hash: 'sha256:d23a820ee07a3c48b58176a6383e2cd51eacb843015aad60288820238a4a595d'}
+  - {seq: 4, role: markers, filename: assets/KR4d0189_004-WYG.markers.yaml, hash: 'sha256:ae8e981690eb3c57fc20e4c3a535cd15a3c601f271eb4d0df5fbc182066bfff2'}
+  - {seq: 5, role: markers, filename: assets/KR4d0189_005-WYG.markers.yaml, hash: 'sha256:a26b7bcb11623b672fc4ab0298726b2b116c71b6796ac5f77a9237a44d936ce9'}
+  - {seq: 6, role: markers, filename: assets/KR4d0189_006-WYG.markers.yaml, hash: 'sha256:3e1fe07c8fefb8b1d175276dc3d2f387e7c5ddb194cf3c2e0a82389728f57ca4'}
+  - {seq: 7, role: markers, filename: assets/KR4d0189_007-WYG.markers.yaml, hash: 'sha256:6c550e95c2f3e3d4c18509daaa133fa250cfb1065d7bbf182b57607727e54f06'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4d0189_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 371
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR4d0189_WYG_000-3a
+    span:
+    - body
+    - 371
+    - 2333
+  label: 原序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4d0189_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 11411
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4d0189_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 7568
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4d0189_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 13341
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4d0189_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 4884
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4d0189_WYG_005-1a
+    span:
+    - body
+    - 0
+    - 4951
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4d0189_WYG_006-1a
+    span:
+    - body
+    - 0
+    - 4605
+  label: 卷六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4d0189_WYG_007-1a
+    span:
+    - body
+    - 0
+    - 6575
+  label: 卷七
+  type: section
+  level: 1
+hash: sha256:bd96674ff62103ebf47b1eb89400f503941cb3928aafe922379411e400ad3883
